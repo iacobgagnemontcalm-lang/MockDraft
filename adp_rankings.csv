@@ -1,401 +1,401 @@
 Rank,Player (Bye),POS,AVG
-1,Jahmyr Gibbs   DET (6),RB,1.5
-2,Bijan Robinson   ATL (11),RB,2.9
-3,Ja'Marr Chase   CIN (6),WR,4.2
-4,Christian McCaffrey   SF (8),RB,6.3
-5,Jaxon Smith-Njigba   SEA (11),WR,6.3
-6,Amon-Ra St. Brown   DET (6),WR,7.9
-7,CeeDee Lamb   DAL (14),WR,10.6
-8,Jonathan Taylor   IND (13),RB,10.8
-9,James Cook III   BUF (7),RB,10.9
-10,Justin Jefferson   MIN (6),WR,13.1
-11,Kenneth Walker III   KC (5),RB,17.4
-12,Puka Nacua   LAR (11),WR,18.3
-13,Chase Brown   CIN (6),RB,20.5
-14,Drake London   ATL (11),WR,20.6
-15,Derrick Henry   BAL (13),RB,20.7
-16,Nico Collins   HOU (8),WR,23.7
-17,Josh Allen   BUF (7),QB,24.1
-18,Ashton Jeanty   LV (13),RB,24.8
-19,Saquon Barkley   PHI (10),RB,26.2
-20,George Pickens   DAL (14),WR,26.6
-21,Chris Olave   NO (8),WR,26.8
-22,De'Von Achane   MIA (6),RB,27.9
-23,Trey McBride   ARI (14),TE,28.1
-24,Omarion Hampton   LAC (7),RB,28.5
-25,Brock Bowers   LV (13),TE,28.6
-26,Javonte Williams   DAL (14),RB,30.6
-27,Malik Nabers   NYG (8),WR,31.3
-28,DeVonta Smith   PHI (10),WR,34.9
-29,Rashee Rice   KC (5),WR,36.0
-30,Kyren Williams   LAR (11),RB,36.5
-31,Zay Flowers   BAL (13),WR,37.2
-32,Tee Higgins   CIN (6),WR,39.6
-33,Garrett Wilson   NYJ (13),WR,42.0
-34,A.J. Brown   NE (11),WR,42.8
-35,Jeremiyah Love   ARI (14),RB,42.8
-36,Breece Hall   NYJ (13),RB,43.3
-37,Tetairoa McMillan   CAR (5),WR,43.6
-38,Bucky Irving   TB (10),RB,44.6
-39,D'Andre Swift   CHI (10),RB,44.7
-40,Joe Burrow   CIN (6),QB,47.8
-41,Emeka Egbuka   TB (10),WR,55.1
-42,Travis Etienne Jr.   NO (8),RB,55.3
-43,Cam Skattebo   NYG (8),RB,56.6
-44,Lamar Jackson   BAL (13),QB,58.1
-45,Colston Loveland   CHI (10),TE,59.4
-46,Ladd McConkey   LAC (7),WR,60.4
-47,Jaylen Waddle   DEN (10),WR,62.8
-48,Davante Adams   LAR (11),WR,62.9
-49,Christian Watson   GB (11),WR,63.1
-50,Bhayshul Tuten   JAC (7),RB,63.4
-51,DJ Moore   BUF (7),WR,64.0
-52,Quinshon Judkins   CLE (11),RB,64.2
-53,Tyler Warren   IND (13),TE,64.6
-54,Jameson Williams   DET (6),WR,65.3
-55,Drake Maye   NE (11),QB,66.8
-56,Luther Burden III   CHI (10),WR,67.3
-57,Jayden Daniels   WAS (7),QB,68.3
-58,Dak Prescott   DAL (14),QB,69.7
-59,George Kittle   SF (8),TE,70.0
-60,Chuba Hubbard   CAR (5),RB,72.5
-61,Mike Evans   SF (8),WR,73.1
-62,Parker Washington   JAC (7),WR,73.7
-63,Rome Odunze   CHI (10),WR,74.2
-64,David Montgomery   HOU (8),RB,75.4
-65,Rhamondre Stevenson   NE (11),RB,78.0
-66,Jaylen Warren   PIT (9),RB,80.0
-67,Terry McLaurin   WAS (7),WR,80.3
-68,Tony Pollard   TEN (9),RB,80.6
-69,Caleb Williams   CHI (10),QB,80.9
-70,Sam LaPorta   DET (6),TE,81.3
-71,Jalen Hurts   PHI (10),QB,82.1
-72,Harold Fannin Jr.   CLE (11),TE,82.3
-73,Jadarian Price   SEA (11),RB,83.8
-74,Brock Purdy   SF (8),QB,85.3
-75,Trevor Lawrence   JAC (7),QB,88.1
-76,Carnell Tate   TEN (9),WR,88.1
-77,TreVeyon Henderson   NE (11),RB,88.5
-78,Marvin Harrison Jr.   HOU (8),WR,91.4
-79,DK Metcalf   PIT (9),WR,92.7
-80,Kyle Pitts Sr.   ATL (11),TE,93.7
-81,Seattle Seahawks   SEA (11),DST,95.0
-82,Tucker Kraft   GB (11),TE,96.5
-83,Denver Broncos   DEN (10),DST,97.9
-84,Travis Kelce   KC (5),TE,98.8
-85,Houston Texans   HOU (8),DST,99.4
-86,Matthew Golden   GB (11),WR,100.0
-87,Brandon Aubrey   DAL (14),K,100.0
-88,Patrick Mahomes II   KC (5),QB,101.9
-89,Courtland Sutton   DEN (10),WR,102.6
-90,Rico Dowdle   PIT (9),RB,103.6
-91,Justin Herbert   LAC (7),QB,103.8
-92,Michael Pittman Jr.   PIT (9),WR,104.1
-93,Brian Thomas Jr.   JAC (7),WR,104.5
-94,Alec Pierce   IND (13),WR,105.5
-95,Michael Wilson   ARI (14),WR,106.6
-96,Blake Corum   LAR (11),RB,107.0
-97,Matthew Stafford   LAR (11),QB,107.2
-98,Chris Godwin Jr.   TB (10),WR,107.5
-99,Jonathon Brooks   CAR (5),RB,108.0
-100,Stefon Diggs   WAS (7),WR,109.2
-101,Josh Jacobs   GB (11),RB,109.3
-102,Los Angeles Rams   LAR (11),DST,109.9
-103,J.K. Dobbins   JAC (7),RB,110.0
-104,Isaiah Likely   NYG (8),TE,112.6
-105,Jared Goff   DET (6),QB,112.9
-106,MarShawn Lloyd   GB (11),RB,114.0
-107,Josh Downs   KC (5),WR,114.2
-108,Bo Nix   DEN (10),QB,115.1
-109,Jaxson Dart   NYG (8),QB,115.2
-110,Quentin Johnston   LAC (7),WR,118.0
-111,Jakobi Meyers   JAC (7),WR,118.3
-112,Ollie Gordon II   MIA (6),RB,118.6
-113,Aaron Jones Sr.   MIN (6),RB,118.6
-114,Kenny Gainwell   TB (10),RB,118.8
-115,Wan'Dale Robinson   TEN (9),WR,119.3
-116,Jayden Reed   GB (11),WR,119.5
-117,Jason Myers   SEA (11),K,120.0
-118,RJ Harvey   DEN (10),RB,120.2
-119,Kyle Monangai   CHI (10),RB,120.2
-120,Jordan Addison   MIN (6),WR,120.3
-121,Minnesota Vikings   MIN (6),DST,121.1
-122,Jonah Coleman   DEN (10),RB,122.2
-123,Khalil Shakir   BUF (7),WR,123.0
-124,Jacory Croskey-Merritt   WAS (7),RB,123.9
-125,Ka'imi Fairbairn   HOU (8),K,123.9
-126,Cameron Dicker   LAC (7),K,124.0
-127,T.J. Hockenson   MIN (6),TE,124.9
-128,Dalton Kincaid   BUF (7),TE,125.6
-129,Dallas Goedert   PHI (10),TE,126.9
-130,Deebo Samuel Sr.   SF (8),WR,127.1
-131,Cam Little   JAC (7),K,128.4
-132,Jalen Coker   CAR (5),WR,128.8
-133,Pittsburgh Steelers   PIT (9),DST,129.3
-134,Xavier Worthy   KC (5),WR,129.6
-135,Jordan Love   GB (11),QB,131.5
-136,Tyler Bass   BUF (7),K,132.5
-137,KC Concepcion Jr.   CLE (11),WR,132.7
-138,Bryce Young   CAR (5),QB,133.2
-139,Philadelphia Eagles   PHI (10),DST,133.4
-140,San Francisco 49ers   SF (8),DST,133.4
-141,Makai Lemon   PHI (10),WR,133.5
-142,Romeo Doubs   NE (11),WR,133.5
-143,C.J. Stroud   HOU (8),QB,133.5
-144,Emmett Johnson   KC (5),RB,133.6
-145,Kirk Cousins   MIN (6),QB,134.9
-146,Kyler Murray   MIN (6),QB,134.9
-147,Mark Andrews   BAL (13),TE,136.6
-148,Rachaad White   WAS (7),RB,137.8
-149,Harrison Mevis   FA,K,138.2
-150,Spencer Shrader   IND (13),K,138.6
-151,Jake Ferguson   DAL (14),TE,138.8
-152,Baker Mayfield   TB (10),QB,139.8
-153,Jordan Mason   MIN (6),RB,139.8
-154,Fernando Mendoza   LV (13),QB,140.1
-155,Tre Tucker   LV (13),WR,140.3
-156,Tampa Bay Buccaneers   TB (10),DST,140.3
-157,Zach Charbonnet   SEA (11),RB,140.3
-158,Detroit Lions   DET (6),DST,140.4
-159,Omar Cooper Jr.   NYJ (13),WR,140.6
-160,Braelon Allen   NYJ (13),RB,141.0
-161,Travis Hunter   JAC (7),WR,141.3
-162,Tyler Shough   NO (8),QB,141.5
-163,Denzel Boston   CLE (11),WR,142.3
-164,Aaron Rodgers   FA,QB,142.4
-165,De'Zhaun Stribling   SF (8),WR,142.6
-166,Cam Ward   TEN (9),QB,142.9
-167,Woody Marks   HOU (8),RB,143.1
-168,Hunter Henry   NE (11),TE,143.2
-169,Kansas City Chiefs   KC (5),DST,143.6
-170,Tyjae Spears   TEN (9),RB,143.6
-171,Will Reichard   MIN (6),K,143.7
-172,Jordyn Tyson   NO (8),WR,144.0
-173,Sam Darnold   SEA (11),QB,144.1
-174,Devaughn Vele   NO (8),WR,144.1
-175,Chicago Bears   CHI (10),DST,144.5
-176,Jake Bates   DET (6),K,144.9
-177,New England Patriots   NE (11),DST,145.0
-178,Mike Washington Jr.   LV (13),RB,145.3
-179,Alvin Kamara   NO (8),RB,145.6
-180,Darren Waller   CAR (5),TE,145.7
-181,Tank Dell   HOU (8),WR,146.0
-182,AJ Barner   SEA (11),TE,146.1
-183,Cincinnati Bengals   CIN (6),DST,146.2
-184,Harrison Butker   KC (5),K,146.3
-185,Chig Okonkwo   WAS (7),TE,146.3
-186,Jake Elliott   PHI (10),K,146.3
-187,Brenton Strange   JAC (7),TE,146.4
-188,Pat Freiermuth   PIT (9),TE,146.5
-189,Jalen Nailor   LV (13),WR,146.5
-190,Dalton Schultz   HOU (8),TE,146.7
-191,Malik Washington   MIA (6),WR,146.7
-192,New York Giants   NYG (8),DST,146.8
-193,Los Angeles Chargers   LAC (7),DST,147.0
-194,Terrance Ferguson   LAR (11),TE,147.0
-195,Nick Folk   FA,K,147.5
-196,Jacksonville Jaguars   JAC (7),DST,147.7
-197,Ja'Kobi Lane   BAL (13),WR,147.7
-198,Oronde Gadsden II   LAC (7),TE,148.3
-199,Juwan Johnson   NO (8),TE,148.4
-200,Buffalo Bills   BUF (7),DST,148.7
-201,Tank Bigsby   PHI (10),RB,148.9
-202,Dontayvion Wicks   PHI (10),WR,149.6
-203,Greg Dulcich   MIA (6),TE,149.6
-204,Chris Rodriguez Jr.   JAC (7),RB,149.9
-205,Tyrone Tracy Jr.   NYG (8),RB,149.9
-206,Rashid Shaheed   SEA (11),WR,150.0
-207,Keaton Mitchell   LAC (7),RB,150.0
-208,Tyler Allgeier   ARI (14),RB,150.0
-209,Chris Boswell   PIT (9),K,150.2
-210,Eddy Pineiro   SF (8),K,150.3
-211,Green Bay Packers   GB (11),DST,150.5
-212,Caleb Douglas   MIA (6),WR,150.7
-213,Malik Willis   MIA (6),QB,150.8
-214,Chase McLaughlin   TB (10),K,152.0
-215,Dallas Cowboys   DAL (14),DST,152.1
-216,Cooper Kupp   SEA (11),WR,152.3
-217,Evan McPherson   CIN (6),K,152.3
-218,Jerry Jeudy   CLE (11),WR,152.5
-219,Kaelon Black   SF (8),RB,152.7
-220,Baltimore Ravens   BAL (13),DST,152.9
-221,Jalen McMillan   TB (10),WR,153.5
-222,Cairo Santos   CHI (10),K,154.1
-223,Daniel Jones   ATL (11),QB,154.7
-224,Andy Borregales   NE (11),K,155.4
-225,Cleveland Browns   CLE (11),DST,157.0
-226,Keenan Allen   SF (8),WR,157.2
-227,Tyler Loop   BAL (13),K,158.3
-228,Kayshon Boutte   HOU (8),WR,162.2
-229,Calvin Ridley   TEN (9),WR,164.8
-230,Tennessee Titans   TEN (9),DST,165.6
-231,Jauan Jennings   FA,WR,165.7
-232,Isiah Pacheco   DET (6),RB,166.7
-233,Malachi Fields   NYG (8),WR,166.9
-234,Dominic Zvada   NYG (8),K,167.0
-235,Justice Hill   BAL (13),RB,167.5
-236,J.J. McCarthy   NYG (8),QB,167.5
-237,Wil Lutz   DEN (10),K,167.8
-238,Samaje Perine   CIN (6),RB,167.9
-239,Mike Gesicki   CIN (6),TE,168.0
-240,Drew Stevens   WAS (7),K,168.1
-241,Brian Robinson Jr.   ATL (11),RB,168.4
-242,Michael Mayer   LV (13),TE,168.5
-243,Shedeur Sanders   CLE (11),QB,168.7
-244,Dylan Sampson   CLE (11),RB,168.7
-245,Washington Commanders   WAS (7),DST,168.7
-246,Kenyon Sadiq   NYJ (13),TE,168.8
-247,Trey Smack   GB (11),K,168.8
-248,Miami Dolphins   MIA (6),DST,168.9
-249,Isaac TeSlaa   DET (6),WR,168.9
-250,Adonai Mitchell   NYJ (13),WR,168.9
-251,Matt Gay   LV,K,168.9
-252,Anthony Richardson Sr.   IND (13),QB,169.0
-253,Keon Coleman   BUF (7),WR,169.1
-254,Arizona Cardinals   ARI (14),DST,169.1
-255,Ryan Flournoy   DAL (14),WR,169.1
-256,Jacoby Brissett   BAL (13),QB,169.1
-257,Mac Jones   SF (8),QB,169.1
-258,Carolina Panthers   CAR (5),DST,169.3
-259,Geno Smith   NYJ (13),QB,169.3
-260,Odell Beckham Jr.   MIN (6),WR,169.3
-261,Michael Penix Jr.   ATL (11),QB,169.3
-262,Darnell Washington   PIT (9),TE,169.3
-263,Las Vegas Raiders   LV (13),DST,169.4
-264,Dawson Knox   BUF (7),TE,169.4
-265,Tommy DeVito   NE,QB,169.4
-266,Ray Davis   BUF (7),RB,169.4
-267,Andre Szmyt   CLE,K,169.4
-268,Ty Johnson   BUF (7),RB,169.4
-269,Jacob Saylors   DET (6),RB,169.5
-270,Najee Harris   FA,RB,169.5
-271,Antonio Williams   WAS (7),WR,169.5
-272,Sione Vaki   DET (6),RB,169.5
-273,Ryan Fitzgerald   CAR (5),K,169.5
-274,Kalif Raymond   CHI (10),WR,169.5
-275,KaVontae Turpin   DAL (14),WR,169.5
-276,Joey Slye   TEN (9),K,169.5
-277,Kyle Juszczyk   SF (8),RB,169.5
-278,Cade Otton   TB (10),TE,169.6
-279,Kaleb Johnson   GB (11),RB,169.6
-280,Chris Brooks   GB (11),RB,169.6
-281,Zavion Thomas   CHI (10),WR,169.6
-282,Rashod Bateman   BAL (13),WR,169.6
-283,Germie Bernard   PIT (9),WR,169.6
-284,Jordan James   SF (8),RB,169.6
-285,Pat Bryant   DEN (10),WR,169.6
-286,Andrei Iosivas   CIN (6),WR,169.6
-287,Savion Williams   GB (11),WR,169.6
-288,Emanuel Wilson   SEA (11),RB,169.6
-289,Chimere Dike   TEN (9),WR,169.6
-290,Tyler Higbee   LAR (11),TE,169.7
-291,Tommy Tremble   CAR (5),TE,169.7
-292,Jaylen Wright   MIA (6),RB,169.7
-293,Will Shipley   PHI (10),RB,169.7
-294,Xavier Hutchinson   HOU (8),WR,169.7
-295,Deshaun Watson   CLE (11),QB,169.7
-296,Tua Tagovailoa   FA,QB,169.7
-297,DeMario Douglas   NE (11),WR,169.7
-298,Evan Engram   DEN (10),TE,169.7
-299,New York Jets   NYJ (13),DST,169.7
-300,Daniel Carlson   MIA (6),K,169.7
-301,Joe Flacco   CIN (6),QB,169.8
-302,Olamide Zaccheaus   ATL (11),WR,169.8
-303,Jaylin Noel   HOU (8),WR,169.8
-304,Indianapolis Colts   IND (13),DST,169.8
-305,Justin Fields   KC (5),QB,169.8
-306,Cole Kmet   CHI (10),TE,169.8
-307,Kyle Williams   NE (11),WR,169.8
-308,Colby Parkinson   LAR (11),TE,169.8
-309,Drew Sample   CIN (6),TE,169.8
-310,Jonnu Smith   GB (11),TE,169.8
-311,Tre' Harris   LAC (7),WR,169.8
-312,Jahan Dotson   ATL (11),WR,169.8
-313,Riley Patterson   BAL,K,169.8
-314,Chad Ryland   ARI (14),K,169.8
-315,Adam Trautman   DEN (10),TE,169.8
-316,Hollywood Brown   FA,WR,169.8
-317,Zachariah Branch   ATL (11),WR,169.8
-318,Chris Bell   MIA (6),WR,169.8
-319,Skyler Bell   BUF (7),WR,169.8
-320,Treylon Burks   WAS (7),WR,169.8
-321,Gunnar Helm   TEN (9),TE,169.8
-322,Noah Gray   KC (5),TE,169.8
-323,Joshua Palmer   BUF (7),WR,169.8
-324,Noah Fant   NO (8),TE,169.8
-325,Malik Davis   DAL (14),RB,169.9
-326,Xavier Legette   CAR (5),WR,169.9
-327,New Orleans Saints   NO (8),DST,169.9
-328,Devontez Walker   BAL (13),WR,169.9
-329,Cade Stover   HOU (8),TE,169.9
-330,Ashton Dulin   IND (13),WR,169.9
-331,Sean Tucker   TB (10),RB,169.9
-332,Ted Hurst III   TB (10),WR,169.9
-333,Jam Miller   ATL (11),RB,169.9
-334,Jameis Winston   NYG (8),QB,169.9
-335,Elijah Higgins   ARI (14),TE,169.9
-336,Seth McGowan   IND (13),RB,169.9
-337,Tyson Bagent   CHI (10),QB,169.9
-338,Isaiah Bond   CLE (11),WR,169.9
-339,Darnell Mooney   NYG (8),WR,169.9
-340,Cyrus Allen   KC (5),WR,169.9
-341,Carson Beck   ARI (14),QB,169.9
-342,Jalen Tolbert   MIA (6),WR,169.9
-343,Elijah Arroyo   SEA (11),TE,169.9
-344,Troy Franklin   DEN (10),WR,169.9
-345,Austin Hooper   ATL (11),TE,169.9
-346,Blake Grupe   LAR (11),K,169.9
-347,Kevin Coleman Jr.   MIA (6),WR,169.9
-348,Tory Horton   SEA (11),WR,169.9
-349,Mason Taylor   NYJ (13),TE,169.9
-350,Theo Johnson   NYG (8),TE,169.9
-351,Eli Raridon   NE (11),TE,169.9
-352,Will Kacmarek   MIA (6),TE,169.9
-353,Isaiah Williams   NYJ (13),WR,169.9
-354,Tyquan Thornton   KC (5),WR,169.9
-355,Ja'Tavion Sanders   CAR (5),TE,169.9
-356,Tanner McKee   PHI,QB,169.9
-357,Charlie Kolar   LAC (7),TE,169.9
-358,Jake Tonges   SF (8),TE,169.9
-359,Malik Benson   LV (13),WR,169.9
-360,David Njoku   LAC (7),TE,169.9
-361,Mack Hollins   NE (11),WR,169.9
-362,John Bates   WAS (7),TE,169.9
-363,Emari Demercado   HOU (8),RB,170.0
-364,Marvin Mims Jr.   DEN (10),WR,170.0
-365,Tahj Brooks   CIN (6),RB,170.0
-366,Jarrett Stidham   DEN,QB,170.0
-367,Dyami Brown   WAS (7),WR,170.0
-368,Nicholas Singleton   TEN (9),RB,170.0
-369,Jack Bech   LV (13),WR,170.0
-370,Erick All Jr.   CIN (6),TE,170.0
-371,Kendrick Bourne   ARI (14),WR,170.0
-372,Josh Oliver   MIN (6),TE,170.0
-373,Isaiah Davis   NYJ (13),RB,170.0
-374,Bryce Lance   NO (8),WR,170.0
-375,Kendre Miller   DAL (14),RB,170.0
-376,Sam Howell   DAL (14),QB,170.0
-377,Brashard Smith   KC (5),RB,170.0
-378,George Holani   SEA (11),RB,170.0
-379,Eli Stowers   PHI (10),TE,170.0
-380,Dylan Laube   LV (13),RB,170.0
-381,Rasheen Ali   BAL (13),RB,170.0
-382,Trey Benson   ARI (14),RB,170.0
-383,Riley Nowakowski   PIT,RB,170.0
-384,LeQuint Allen Jr.   JAC (7),RB,170.0
-385,Ameer Abdullah   JAC (7),RB,170.0
-386,Max Klare   LAR (11),TE,170.0
-387,Jalon Daniels   TB,QB,170.1
-388,Bam Knight   ARI (14),RB,170.1
-389,Ty Simpson   LAR (11),QB,170.1
-390,Marcus Mariota   WAS (7),QB,170.1
-391,Demond Claiborne   MIN (6),RB,170.1
-392,DJ Giddens   IND (13),RB,170.1
-393,Tyler Badie   DEN (10),RB,170.1
-394,Kaytron Allen   MIA (6),RB,170.1
-395,James Conner   ARI (14),RB,170.1
-396,Eli Heidenreich   PIT (9),RB,170.1
-397,Kimani Vidal   LAC (7),RB,170.2
-398,Adam Randall   BAL (13),RB,170.2
-399,Kene Nwangwu   NYJ (13),RB,170.2
-400,Atlanta Falcons   ATL (11),DST,171.2
+1,Jahmyr Gibbs   DET (6),RB,57.6
+2,Bijan Robinson   ATL (11),RB,58.1
+3,Ja'Marr Chase   CIN (6),WR,59.0
+4,Puka Nacua   LAR (11),WR,59.9
+5,Christian McCaffrey   SF (8),RB,60.5
+6,Jonathan Taylor   IND (13),RB,61.2
+7,Jaxon Smith-Njigba   SEA (11),WR,61.3
+8,Amon-Ra St. Brown   DET (6),WR,61.5
+9,James Cook III   BUF (7),RB,63.5
+10,CeeDee Lamb   DAL (14),WR,63.9
+11,Justin Jefferson   MIN (6),WR,65.0
+12,De'Von Achane   MIA (6),RB,65.8
+13,Saquon Barkley   PHI (10),RB,66.4
+14,Chase Brown   CIN (6),RB,66.6
+15,Derrick Henry   BAL (13),RB,66.9
+16,Drake London   ATL (11),WR,68.2
+17,Kenneth Walker III   KC (5),RB,68.4
+18,Nico Collins   HOU (8),WR,70.1
+19,Ashton Jeanty   LV (13),RB,70.3
+20,Omarion Hampton   LAC (7),RB,70.4
+21,A.J. Brown   NE (11),WR,71.2
+22,George Pickens   DAL (14),WR,71.6
+23,Chris Olave   NO (8),WR,73.1
+24,Josh Allen   BUF (7),QB,74.6
+25,Brock Bowers   LV (13),TE,75.1
+26,Rashee Rice   KC (5),WR,75.3
+27,Malik Nabers   NYG (8),WR,76.2
+28,DeVonta Smith   PHI (10),WR,76.2
+29,Kyren Williams   LAR (11),RB,76.2
+30,Jeremiyah Love   ARI (14),RB,76.3
+31,Javonte Williams   DAL (14),RB,76.8
+32,Zay Flowers   BAL (13),WR,77.0
+33,Trey McBride   ARI (14),TE,78.0
+34,Breece Hall   NYJ (13),RB,78.2
+35,Tee Higgins   CIN (6),WR,79.7
+36,Garrett Wilson   NYJ (13),WR,80.6
+37,Tetairoa McMillan   CAR (5),WR,81.8
+38,Cam Skattebo   NYG (8),RB,83.5
+39,Travis Etienne Jr.   NO (8),RB,83.6
+40,Jaylen Waddle   DEN (10),WR,84.0
+41,Emeka Egbuka   TB (10),WR,84.3
+42,Ladd McConkey   LAC (7),WR,84.7
+43,D'Andre Swift   CHI (10),RB,85.4
+44,Lamar Jackson   BAL (13),QB,88.1
+45,Davante Adams   LAR (11),WR,89.2
+46,Bucky Irving   TB (10),RB,89.9
+47,Drake Maye   NE (11),QB,89.9
+48,Colston Loveland   CHI (10),TE,89.9
+49,Quinshon Judkins   CLE (11),RB,91.0
+50,Joe Burrow   CIN (6),QB,91.1
+51,DJ Moore   BUF (7),WR,91.6
+52,Terry McLaurin   WAS (7),WR,91.8
+53,David Montgomery   HOU (8),RB,91.9
+54,Luther Burden III   CHI (10),WR,92.4
+55,Jameson Williams   DET (6),WR,92.9
+56,Tyler Warren   IND (13),TE,94.8
+57,Bhayshul Tuten   JAC (7),RB,95.5
+58,Christian Watson   GB (11),WR,96.5
+59,Rome Odunze   CHI (10),WR,97.4
+60,Mike Evans   SF (8),WR,98.1
+61,Jadarian Price   SEA (11),RB,98.6
+62,Jalen Hurts   PHI (10),QB,99.6
+63,Rhamondre Stevenson   NE (11),RB,100.2
+64,Parker Washington   JAC (7),WR,100.2
+65,Jaylen Warren   PIT (9),RB,101.5
+66,TreVeyon Henderson   NE (11),RB,101.9
+67,Dak Prescott   DAL (14),QB,103.2
+68,Marvin Harrison Jr.   HOU (8),WR,104.7
+69,Jayden Daniels   WAS (7),QB,105.0
+70,DK Metcalf   PIT (9),WR,106.3
+71,Caleb Williams   CHI (10),QB,107.2
+72,Sam LaPorta   DET (6),TE,107.5
+73,Harold Fannin Jr.   CLE (11),TE,108.2
+74,George Kittle   SF (8),TE,108.3
+75,Tony Pollard   TEN (9),RB,108.4
+76,Carnell Tate   TEN (9),WR,109.7
+77,Chuba Hubbard   CAR (5),RB,110.2
+78,Kyle Pitts Sr.   ATL (11),TE,110.3
+79,Tucker Kraft   GB (11),TE,111.4
+80,Brian Thomas Jr.   JAC (7),WR,111.8
+81,Rico Dowdle   PIT (9),RB,112.2
+82,Matthew Stafford   LAR (11),QB,113.2
+83,Alec Pierce   IND (13),WR,113.4
+84,Chris Godwin Jr.   TB (10),WR,113.5
+85,Trevor Lawrence   JAC (7),QB,114.0
+86,Josh Jacobs   GB (11),RB,114.1
+87,Courtland Sutton   DEN (10),WR,114.3
+88,Michael Wilson   ARI (14),WR,115.2
+89,Justin Herbert   LAC (7),QB,115.3
+90,J.K. Dobbins   JAC (7),RB,116.7
+91,Brock Purdy   SF (8),QB,117.4
+92,Jonathon Brooks   CAR (5),RB,118.0
+93,Seattle Seahawks   SEA (11),DST,119.4
+94,Denver Broncos   DEN (10),DST,121.2
+95,Josh Downs   KC (5),WR,121.6
+96,Quentin Johnston   LAC (7),WR,121.8
+97,Houston Texans   HOU (8),DST,122.1
+98,Michael Pittman Jr.   PIT (9),WR,122.3
+99,MarShawn Lloyd   GB (11),RB,122.3
+100,Jayden Reed   GB (11),WR,123.0
+101,Los Angeles Rams   LAR (11),DST,123.2
+102,Stefon Diggs   WAS (7),WR,124.3
+103,Travis Kelce   KC (5),TE,124.3
+104,Bo Nix   DEN (10),QB,124.5
+105,RJ Harvey   DEN (10),RB,125.6
+106,Jared Goff   DET (6),QB,125.9
+107,Jordan Addison   MIN (6),WR,126.6
+108,Aaron Jones Sr.   MIN (6),RB,127.5
+109,Patrick Mahomes II   KC (5),QB,127.5
+110,Brandon Aubrey   DAL (14),K,127.8
+111,Ollie Gordon II   MIA (6),RB,128.2
+112,Kyle Monangai   CHI (10),RB,128.9
+113,Jaxson Dart   NYG (8),QB,129.1
+114,Wan'Dale Robinson   TEN (9),WR,129.2
+115,Kenny Gainwell   TB (10),RB,129.5
+116,Jacory Croskey-Merritt   WAS (7),RB,130.0
+117,Blake Corum   LAR (11),RB,130.0
+118,Matthew Golden   GB (11),WR,130.2
+119,Jakobi Meyers   JAC (7),WR,130.5
+120,Khalil Shakir   BUF (7),WR,131.4
+121,Jordan Mason   MIN (6),RB,132.4
+122,Dalton Kincaid   BUF (7),TE,133.6
+123,Dallas Goedert   PHI (10),TE,133.7
+124,Xavier Worthy   KC (5),WR,133.7
+125,Deebo Samuel Sr.   SF (8),WR,134.2
+126,Jason Myers   SEA (11),K,134.4
+127,Romeo Doubs   NE (11),WR,135.8
+128,Jalen Coker   CAR (5),WR,135.8
+129,KC Concepcion Jr.   CLE (11),WR,137.2
+130,Bryce Young   CAR (5),QB,137.3
+131,Philadelphia Eagles   PHI (10),DST,137.3
+132,Kirk Cousins   MIN (6),QB,137.8
+133,Kyler Murray   MIN (6),QB,138.6
+134,Makai Lemon   PHI (10),WR,138.6
+135,Cameron Dicker   LAC (7),K,139.3
+136,Isaiah Likely   NYG (8),TE,139.9
+137,Omar Cooper Jr.   NYJ (13),WR,140.6
+138,Tre Tucker   LV (13),WR,140.7
+139,Mark Andrews   BAL (13),TE,140.8
+140,Ka'imi Fairbairn   HOU (8),K,141.5
+141,Baker Mayfield   TB (10),QB,141.6
+142,Braelon Allen   NYJ (13),RB,142.0
+143,Minnesota Vikings   MIN (6),DST,142.2
+144,Brian Robinson Jr.   ATL (11),RB,142.6
+145,Jordan Love   GB (11),QB,142.7
+146,Aaron Rodgers   FA,QB,142.8
+147,Emmett Johnson   KC (5),RB,142.9
+148,Detroit Lions   DET (6),DST,143.0
+149,Rashid Shaheed   SEA (11),WR,143.1
+150,Fernando Mendoza   LV (13),QB,143.2
+151,Denzel Boston   CLE (11),WR,143.5
+152,Jake Ferguson   DAL (14),TE,143.5
+153,Tyler Shough   NO (8),QB,143.9
+154,Jonah Coleman   DEN (10),RB,144.0
+155,Rachaad White   WAS (7),RB,144.5
+156,Devaughn Vele   NO (8),WR,144.7
+157,Hunter Henry   NE (11),TE,144.7
+158,Sam Darnold   SEA (11),QB,145.0
+159,Woody Marks   HOU (8),RB,145.2
+160,Jordyn Tyson   NO (8),WR,145.2
+161,Tyjae Spears   TEN (9),RB,145.5
+162,Ray Davis   BUF (7),RB,145.6
+163,Harrison Mevis   FA,K,145.6
+164,Mike Washington Jr.   LV (13),RB,145.7
+165,Cam Ward   TEN (9),QB,145.9
+166,Isaac TeSlaa   DET (6),WR,145.9
+167,Germie Bernard   PIT (9),WR,146.0
+168,Darren Waller   CAR (5),TE,146.1
+169,Zach Charbonnet   SEA (11),RB,146.2
+170,David Njoku   LAC (7),TE,146.3
+171,Alvin Kamara   NO (8),RB,146.4
+172,Jalen Nailor   LV (13),WR,146.6
+173,Travis Hunter   JAC (7),WR,146.6
+174,Spencer Shrader   IND (13),K,146.7
+175,Chicago Bears   CHI (10),DST,146.8
+176,Malik Washington   MIA (6),WR,146.8
+177,New England Patriots   NE (11),DST,146.8
+178,San Francisco 49ers   SF (8),DST,146.8
+179,AJ Barner   SEA (11),TE,146.8
+180,Pat Freiermuth   PIT (9),TE,147.1
+181,Tampa Bay Buccaneers   TB (10),DST,147.1
+182,De'Zhaun Stribling   SF (8),WR,147.2
+183,New York Giants   NYG (8),DST,147.3
+184,Dalton Schultz   HOU (8),TE,147.4
+185,T.J. Hockenson   MIN (6),TE,147.4
+186,Adonai Mitchell   NYJ (13),WR,147.4
+187,Cincinnati Bengals   CIN (6),DST,147.5
+188,Los Angeles Chargers   LAC (7),DST,147.5
+189,Keenan Allen   SF (8),WR,147.5
+190,Terrance Ferguson   LAR (11),TE,147.6
+191,Nick Folk   FA,K,147.6
+192,Jake Elliott   PHI (10),K,147.8
+193,Ja'Kobi Lane   BAL (13),WR,148.1
+194,Chig Okonkwo   WAS (7),TE,148.2
+195,Oronde Gadsden II   LAC (7),TE,148.2
+196,Kenyon Sadiq   NYJ (13),TE,148.4
+197,Harrison Butker   KC (5),K,148.7
+198,C.J. Stroud   HOU (8),QB,148.8
+199,Jake Bates   DET (6),K,148.8
+200,Brenton Strange   JAC (7),TE,148.8
+201,Juwan Johnson   NO (8),TE,148.9
+202,Tank Bigsby   PHI (10),RB,148.9
+203,Tyler Bass   BUF (7),K,149.2
+204,Tank Dell   HOU (8),WR,149.3
+205,Dontayvion Wicks   PHI (10),WR,149.7
+206,Greg Dulcich   MIA (6),TE,149.8
+207,Kansas City Chiefs   KC (5),DST,149.9
+208,Kayshon Boutte   HOU (8),WR,150.0
+209,Tyrone Tracy Jr.   NYG (8),RB,150.0
+210,Trey Smack   GB (11),K,150.2
+211,Keaton Mitchell   LAC (7),RB,150.4
+212,Jacksonville Jaguars   JAC (7),DST,150.5
+213,Malik Willis   MIA (6),QB,151.1
+214,Tyler Allgeier   ARI (14),RB,151.2
+215,Caleb Douglas   MIA (6),WR,151.3
+216,Will Reichard   MIN (6),K,151.4
+217,Buffalo Bills   BUF (7),DST,151.5
+218,Cam Little   JAC (7),K,151.8
+219,Green Bay Packers   GB (11),DST,151.9
+220,Chris Boswell   PIT (9),K,152.5
+221,Chris Rodriguez Jr.   JAC (7),RB,152.7
+222,Jerry Jeudy   CLE (11),WR,152.9
+223,Cooper Kupp   SEA (11),WR,152.9
+224,Dallas Cowboys   DAL (14),DST,152.9
+225,Kaelon Black   SF (8),RB,153.5
+226,Chase McLaughlin   TB (10),K,153.5
+227,Pittsburgh Steelers   PIT (9),DST,153.7
+228,Evan McPherson   CIN (6),K,154.3
+229,Jalen McMillan   TB (10),WR,155.2
+230,Andy Borregales   NE (11),K,155.6
+231,Eddy Pineiro   SF (8),K,155.7
+232,Daniel Jones   ATL (11),QB,155.9
+233,Cairo Santos   CHI (10),K,156.9
+234,Wil Lutz   DEN (10),K,157.6
+235,Baltimore Ravens   BAL (13),DST,157.8
+236,Tyler Loop   BAL (13),K,159.1
+237,Cleveland Browns   CLE (11),DST,159.6
+238,Calvin Ridley   TEN (9),WR,164.9
+239,Jauan Jennings   FA,WR,165.8
+240,Tennessee Titans   TEN (9),DST,166.1
+241,Isiah Pacheco   DET (6),RB,170.0
+242,Dylan Sampson   CLE (11),RB,170.0
+243,Samaje Perine   CIN (6),RB,170.0
+244,Rashod Bateman   BAL (13),WR,170.0
+245,Jaylin Noel   HOU (8),WR,170.0
+246,Najee Harris   FA,RB,170.0
+247,Justice Hill   BAL (13),RB,170.0
+248,Malachi Fields   NYG (8),WR,170.0
+249,Tre' Harris   LAC (7),WR,170.0
+250,Ryan Flournoy   DAL (14),WR,170.0
+251,Zachariah Branch   ATL (11),WR,170.0
+252,Kimani Vidal   LAC (7),RB,170.0
+253,Jaylen Wright   MIA (6),RB,170.0
+254,Gunnar Helm   TEN (9),TE,170.0
+255,Jacoby Brissett   BAL (13),QB,170.0
+256,Ty Johnson   BUF (7),RB,170.0
+257,Chris Brooks   GB (11),RB,170.0
+258,Brashard Smith   KC (5),RB,170.0
+259,Malik Davis   DAL (14),RB,170.0
+260,Xavier Legette   CAR (5),WR,170.0
+261,Jahan Dotson   ATL (11),WR,170.0
+262,Xavier Hutchinson   HOU (8),WR,170.0
+263,Jalen Tolbert   MIA (6),WR,170.0
+264,Chris Bell   MIA (6),WR,170.0
+265,DeMario Douglas   NE (11),WR,170.0
+266,Antonio Williams   WAS (7),WR,170.0
+267,Tyquan Thornton   KC (5),WR,170.0
+268,Isaiah Davis   NYJ (13),RB,170.0
+269,Jacob Saylors   DET (6),RB,170.0
+270,LeQuint Allen Jr.   JAC (7),RB,170.0
+271,George Holani   SEA (11),RB,170.0
+272,Sean Tucker   TB (10),RB,170.0
+273,Seth McGowan   IND (13),RB,170.0
+274,Jordan James   SF (8),RB,170.0
+275,Will Shipley   PHI (10),RB,170.0
+276,Emanuel Wilson   SEA (11),RB,170.0
+277,Emari Demercado   HOU (8),RB,170.0
+278,Keon Coleman   BUF (7),WR,170.0
+279,New Orleans Saints   NO (8),DST,170.0
+280,Cade Otton   TB (10),TE,170.0
+281,Pat Bryant   DEN (10),WR,170.0
+282,Marvin Mims Jr.   DEN (10),WR,170.0
+283,Andrei Iosivas   CIN (6),WR,170.0
+284,Kevin Coleman Jr.   MIA (6),WR,170.0
+285,Kaleb Johnson   GB (11),RB,170.0
+286,Nicholas Singleton   TEN (9),RB,170.0
+287,Geno Smith   NYJ (13),QB,170.0
+288,Deshaun Watson   CLE (11),QB,170.0
+289,KaVontae Turpin   DAL (14),WR,170.0
+290,Jack Bech   LV (13),WR,170.0
+291,Tory Horton   SEA (11),WR,170.0
+292,Ted Hurst III   TB (10),WR,170.0
+293,Kendre Miller   DAL (14),RB,170.0
+294,Tahj Brooks   CIN (6),RB,170.0
+295,Demond Claiborne   MIN (6),RB,170.0
+296,Rasheen Ali   BAL (13),RB,170.0
+297,Kaytron Allen   MIA (6),RB,170.0
+298,DJ Giddens   IND (13),RB,170.0
+299,Sione Vaki   DET (6),RB,170.0
+300,Kene Nwangwu   NYJ (13),RB,170.0
+301,Darnell Mooney   NYG (8),WR,170.0
+302,New York Jets   NYJ (13),DST,170.0
+303,Evan Engram   DEN (10),TE,170.0
+304,Mike Gesicki   CIN (6),TE,170.0
+305,Michael Mayer   LV (13),TE,170.0
+306,Mack Hollins   NE (11),WR,170.0
+307,Cyrus Allen   KC (5),WR,170.0
+308,Tua Tagovailoa   FA,QB,170.0
+309,Indianapolis Colts   IND (13),DST,170.0
+310,Shedeur Sanders   CLE (11),QB,170.0
+311,Bam Knight   ARI (14),RB,170.0
+312,Dylan Laube   LV (13),RB,170.0
+313,Tyler Badie   DEN (10),RB,170.0
+314,Ameer Abdullah   JAC (7),RB,170.0
+315,Adam Randall   BAL (13),RB,170.0
+316,James Conner   ARI (14),RB,170.0
+317,Eli Heidenreich   PIT (9),RB,170.0
+318,Michael Penix Jr.   ATL (11),QB,170.0
+319,Jake Tonges   SF (8),TE,170.0
+320,Colby Parkinson   LAR (11),TE,170.0
+321,Erick All Jr.   CIN (6),TE,170.0
+322,Darnell Washington   PIT (9),TE,170.0
+323,J.J. McCarthy   NYG (8),QB,170.0
+324,Carson Beck   ARI (14),QB,170.0
+325,Justin Fields   KC (5),QB,170.0
+326,Joe Flacco   CIN (6),QB,170.0
+327,Mac Jones   SF (8),QB,170.0
+328,Jam Miller   ATL (11),RB,170.0
+329,Trey Benson   ARI (14),RB,170.0
+330,Riley Nowakowski   PIT,RB,170.0
+331,Dawson Knox   BUF (7),TE,170.0
+332,Elijah Arroyo   SEA (11),TE,170.0
+333,Mason Taylor   NYJ (13),TE,170.0
+334,Theo Johnson   NYG (8),TE,170.0
+335,Cole Kmet   CHI (10),TE,170.0
+336,Ja'Tavion Sanders   CAR (5),TE,170.0
+337,Noah Gray   KC (5),TE,170.0
+338,Eli Stowers   PHI (10),TE,170.0
+339,Tyler Higbee   LAR (11),TE,170.0
+340,Max Klare   LAR (11),TE,170.0
+341,Drew Sample   CIN (6),TE,170.0
+342,Eli Raridon   NE (11),TE,170.0
+343,Ty Simpson   LAR (11),QB,170.0
+344,Jameis Winston   NYG (8),QB,170.0
+345,Anthony Richardson Sr.   IND (13),QB,170.0
+346,Jalon Daniels   TB,QB,170.0
+347,Jarrett Stidham   DEN,QB,170.0
+348,Tommy DeVito   NE,QB,170.0
+349,Marcus Mariota   WAS (7),QB,170.0
+350,Tyson Bagent   CHI (10),QB,170.0
+351,Sam Howell   DAL (14),QB,170.0
+352,Tanner McKee   PHI,QB,170.0
+353,Daniel Carlson   MIA (6),K,170.0
+354,Dominic Zvada   NYG (8),K,170.0
+355,Drew Stevens   WAS (7),K,170.0
+356,Riley Patterson   BAL,K,170.0
+357,Matt Gay   LV,K,170.0
+358,Ryan Fitzgerald   CAR (5),K,170.0
+359,Joey Slye   TEN (9),K,170.0
+360,Chad Ryland   ARI (14),K,170.0
+361,Andre Szmyt   CLE,K,170.0
+362,Blake Grupe   LAR (11),K,170.0
+363,Carolina Panthers   CAR (5),DST,170.0
+364,Washington Commanders   WAS (7),DST,170.0
+365,Las Vegas Raiders   LV (13),DST,170.0
+366,Arizona Cardinals   ARI (14),DST,170.0
+367,Miami Dolphins   MIA (6),DST,170.0
+368,Odell Beckham Jr.   MIN (6),WR,170.0
+369,Malik Benson   LV (13),WR,170.0
+370,Kyle Williams   NE (11),WR,170.0
+371,Troy Franklin   DEN (10),WR,170.0
+372,Joshua Palmer   BUF (7),WR,170.0
+373,Kendrick Bourne   ARI (14),WR,170.0
+374,Kalif Raymond   CHI (10),WR,170.0
+375,Dyami Brown   WAS (7),WR,170.0
+376,Treylon Burks   WAS (7),WR,170.0
+377,Kyle Juszczyk   SF (8),RB,170.0
+378,Devontez Walker   BAL (13),WR,170.0
+379,Tommy Tremble   CAR (5),TE,170.0
+380,Austin Hooper   ATL (11),TE,170.0
+381,Elijah Higgins   ARI (14),TE,170.0
+382,Bryce Lance   NO (8),WR,170.0
+383,Savion Williams   GB (11),WR,170.0
+384,Jonnu Smith   GB (11),TE,170.0
+385,Will Kacmarek   MIA (6),TE,170.0
+386,Noah Fant   NO (8),TE,170.0
+387,Chimere Dike   TEN (9),WR,170.0
+388,Josh Oliver   MIN (6),TE,170.0
+389,Adam Trautman   DEN (10),TE,170.0
+390,Zavion Thomas   CHI (10),WR,170.0
+391,Charlie Kolar   LAC (7),TE,170.0
+392,Isaiah Bond   CLE (11),WR,170.0
+393,Cade Stover   HOU (8),TE,170.0
+394,John Bates   WAS (7),TE,170.0
+395,Hollywood Brown   FA,WR,170.0
+396,Skyler Bell   BUF (7),WR,170.0
+397,Olamide Zaccheaus   ATL (11),WR,170.0
+398,Ashton Dulin   IND (13),WR,170.0
+399,Isaiah Williams   NYJ (13),WR,170.0
+400,Atlanta Falcons   ATL (11),DST,171.4
